@@ -26,7 +26,6 @@ It highlights major global trading sessions directly on the chart and provides o
 
 The script identifies each major forex session using `input.session()` times,  
 then overlays color-coded boxes and lines during the session.  
-You can toggle each feature (Range, VWAP, Trendline, etc.) in the settings menu.
 
 ---
 
